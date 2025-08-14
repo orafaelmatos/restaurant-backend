@@ -1,0 +1,27 @@
+spring:
+  devtools:
+    restart:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/restaurant_saas
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: "CHANGE_ME_SUPER_SECRET_256_BITS_OR_MORE_FOR_SECURITY"
+    expiration: 604800 # seconds (7 days)

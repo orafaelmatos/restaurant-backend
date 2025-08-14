@@ -1,0 +1,20 @@
+# POST http://localhost:8080/auth/register
+# Content-Type: application/json
+
+# {
+#     "restaurantName": "Restaurante Teste",
+#     "ownerName": "João da Silva",
+#     "email": "joao@example.com",
+#     "password": "123456"
+# }
+
+# POST http://localhost:8080/auth/login
+# Content-Type: application/json
+
+# {
+#     "email": "joao@example.com",
+#     "password": "123456"
+# }
+
+GET http://localhost:8080/orders
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2FvQGV4YW1wbGUuY29tIiwicmlkIjoxLCJyb2xlIjoiT1dORVIiLCJ1aWQiOjEsImlhdCI6MTc1NTEzMTkyOSwiZXhwIjoxNzU1NzM2NzI5fQ.x-aZTNviipUVac6DP1puzNNJ6c_iSfg4gdGxi7wnx4Q
